@@ -4,7 +4,7 @@
 
 `name`的顶层方案使用领域长名，如 `devops-engineering`。
 
-子方案用 `{parent}-{child}`，如 `software-engineering-collect`。
+子方案用 `{parent}-{child}`。暂定的默认子方案是三个阶段：`{parent}-clarify`、`{parent}-summarize`、`{parent}-verify`，如 `software-engineering-clarify`。
 
 ## 摘要
 

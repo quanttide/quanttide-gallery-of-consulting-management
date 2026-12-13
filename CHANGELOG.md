@@ -8,6 +8,11 @@
 
 ---
 
+## [0.1.0-beta.1] - 2026-12-13
+
+### Changed
+- 子方案命名约定补默认三阶段：`{parent}-clarify`、`{parent}-summarize`、`{parent}-verify`；原 `software-engineering-collect` 示例换为 `software-engineering-clarify`。
+
 ## [0.1.0-alpha.1] - 2026-12-13
 
 ### Added
