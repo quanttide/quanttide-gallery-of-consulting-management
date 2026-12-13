@@ -2,7 +2,7 @@
 
 1. 澄清（clarify）
 2. 总结（summarize）
-3.  验证（verify）
+3. 验证（verify）
 
 ## 澄清
 

@@ -1,8 +1,8 @@
 version: 1
 project:
-  title: 量潮咨询管理案例集
-  description: 量潮咨询管理案例集 - 领域实践案例与成果展示。
-  keywords: [量潮, 咨询管理, 案例集]
+  title: 量潮咨询管理案例
+  description: 量潮咨询管理案例
+  keywords: [量潮, 咨询管理, 案例]
   authors:
     - name: 量潮科技
   license: CC-BY-4.0
