@@ -1,7 +1,7 @@
 ---
 title: 量潮AI办公解决方案
 description: 把 AI 进入日常办公的平台选择与落地走法做成可交付方案。
-status: 待验证
+status: pending-verification
 ---
 
 # 量潮AI办公解决方案

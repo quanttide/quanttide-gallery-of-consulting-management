@@ -1,7 +1,7 @@
 ---
 title: 量潮学习管理解决方案
 description: 把班级管理从口口相传变成有据可查的事实源与收—评—回流循环。
-status: 待验证
+status: pending-verification
 ---
 
 # 量潮学习管理解决方案

@@ -1,7 +1,7 @@
 ---
 title: 量潮AI编程解决方案
 description: 帮实训基地与课堂新人熟悉千仓结构，一个人走通 issue → PR → 合并的参与流程。
-status: 待验证
+status: pending-verification
 ---
 
 # 量潮AI编程解决方案
