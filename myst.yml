@@ -10,7 +10,6 @@ project:
     - file: index.md
     - title: 解决方案
       children:
-        - file: solutions/index.md
         - file: solutions/consulting-management.md
         - file: solutions/learning-management.md
         - file: solutions/software-engineering.md
