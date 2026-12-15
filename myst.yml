@@ -11,6 +11,11 @@ project:
     - title: 解决方案
       children:
         - file: solutions/index.md
+        - file: solutions/consulting-management.md
+        - file: solutions/learning-management.md
+        - file: solutions/software-engineering.md
+        - file: solutions/vibe-coding.md
+        - file: solutions/vibe-working.md
 site:
   template: book-theme
   options:

@@ -10,6 +10,11 @@
 
 ## [Unreleased]
 
+### Added
+
+- 由 `data/profile` 固化迁入五个案例：`learning-management`（学习管理）、`software-engineering`（软件工程）、`consulting-management`（咨询管理）、`vibe-coding`（AI 编程）、`vibe-working`（AI 办公）。
+- 软件工程与咨询管理两案例把 clarify / summarize / verify 三个子方案并入四段正文：阶段作处方段内小节，只写操作与验收，不重复「原因」。
+
 ## [0.1.0-rc.1] - 2026-12-13
 
 ### Changed
