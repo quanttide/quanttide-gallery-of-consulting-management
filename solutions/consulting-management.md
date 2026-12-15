@@ -1,7 +1,7 @@
 ---
 title: 量潮咨询管理解决方案
 description: 把咨询工作本身写成可执行、可移交的方案，让方法从隐性变成显型，先在自己身上跑通。
-status: pending-verification
+status: pending
 ---
 
 # 量潮咨询管理解决方案

@@ -1,7 +1,7 @@
 ---
 title: 量潮软件工程解决方案
 description: 追求可控的技术债务，把问题从「心里的」搬到「纸上的」，从而腾出手来开工。
-status: pending-verification
+status: pending
 ---
 
 # 量潮软件工程解决方案
